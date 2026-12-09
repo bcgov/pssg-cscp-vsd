@@ -40,7 +40,7 @@
 # ##################################################################################################
 
 # --- Build Stage ---
-FROM node:22.23.1-alpine@sha256:16e22a550f3863206a3f701448c45f7912c6896a62de43add43bb9c86130c3e2 AS build
+FROM node:22.23.5-alpine@sha256:4e5e4d771c83a7427bf92fa7706b43a3bb0e0374ff2583319a4af2e46e05e694 AS build
 # upgraded from 8.9.4
 
 # Python/build tools no longer needed since we replaced node-sass with dart-sass
